@@ -1,0 +1,11 @@
+/* BUTTONS
+------------------------------------*/
+.btn {
+  display: inline-block;
+  background-color: var(--color-green);
+  color: var(--color-white);
+  padding-block: 0.75rem;
+  padding-inline: 1.5rem;
+  text-decoration: none;
+  border-radius: 0.3125rem;
+}

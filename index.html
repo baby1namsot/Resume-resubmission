@@ -1,53 +1,137 @@
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Christina Truong, Tech Educator and Content Creator</title>
-   <link rel="stylesheet" href="css/styles.css">
+    <title>Baby | Communication Design Student</title>
+    <link rel="stylesheet" href="css/styles.css">
   </head>
+
   <body class="home">
-    <!-- //  INTRO  // -->
-    <header>
-      <!-- Start content edits below this line. -->
-      <h1>Baby</h1>
-      <h2>Communication Design Student</h2>
 
+    <!-- NAVIGATION -->
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="content-wrapper">
+        <a class="logo active" href="index.html" aria-current="page">Baby</a>
 
-      <!-- End content edits here. -->
+        <ul>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li>
+            <button
+              type="button"
+              class="contact-button"
+              popovertarget="contact-popover"
+            >
+              Contact
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HOME HEADER -->
+    <header class="home-header">
+      <div class="content-wrapper">
+        <h1>Baby</h1>
+        <h2>Communication Design Student</h2>
+      </div>
     </header>
 
-    <!-- //  ABOUT ME  // -->
+    <!-- ABOUT ME -->
     <main>
-      <p>With over 15 years of experience as a front-end developer, I've had the opportunity to work on a wide range of projects and with many different organizations. I also enjoy sharing knowledge and helping others learn and grow in their careers through teaching. If you're interested in web development or just looking to brush up on your skills, check out my <a href="https://christinatruong.com/courses/" target="_blank">courses</a> or my YouTube series <a href="https://www.youtube.com/@madebychristina" target="_blank">Decoded by Christina</a>.</p>
+      <section class="about-me">
+        <h2>About Me</h2>
 
-      <p>To learn more about my work history, check out my <a href="resume.html"> resume</a>. Thanks for stopping by!</p>
+        <p>
+          Hi, my name is Baby. I am a Communication
+          Design student at North Island College.
+          I enjoy graphic design, typography,
+          web design, and UI/UX design.
+        </p>
+
+        <p>
+          I love learning new creative skills and
+          working on design projects. I am interested
+          in creating simple and meaningful designs.
+        </p>
+
+        <p>
+          To learn more about my education and work
+          experience, check out my
+          <a href="resume.html">resume</a>.
+          You can also explore my
+          <a href="projects.html">design projects</a>.
+        </p>
+
+        <p>Thank you for visiting my website!</p>
+      </section>
     </main>
 
-    <!-- //  FOOTER INFO, SOCIAL MEDIA  // -->
+    <!-- FOOTER -->
     <footer>
-      <p>© 2023 by Christina Truong |  <a href="mailto:email@example.com">email@example.com</a></p>
+      <p>
+        &copy; 2026 Baby |
+        <a href="mailto:babynamsot123@gmail.com">
+          babynamsot123@gmail.com
+        </a>
+      </p>
 
       <ul>
         <li>
-          <a href="https://www.youtube.com/@madebychristina" target="_blank"><img src="images/icon-logo-youtube.png" alt="My YouTube channel"></a>
-        </li>
-        <li>
-          <a href="https://ko-fi.com/christinatruong" target="_blank"><img src="images/icon-logo-ko-fi.png" alt="My Ko-Fi homepage"></a>
-        </li>
-        <li>
-          <a href="https://medium.com/@christinatruong" target="_blank"><img src="images/icon-logo-medium.png" alt="My Medium homepage"></a>
-        </li>
-        <li>
-          <a href="https://www.instagram.com/christina.is.online/" target="_blank"><img src="images/icon-logo-instagram.png" alt="My Instagram"></a>
-        </li>
-        <li>
-          <a href="https://ca.linkedin.com/in/christinatruong" target="_blank"><img src="images/icon-logo-linkedin.png" alt="My LinkedIn profile"></a>
-        </li>
-        <li>
-          <a href="https://twitter.com/christinatruong" target="_blank"><img src="images/icon-logo-twitter.png" alt="My Twitter profile"></a>
+          <a
+            href="https://www.linkedin.com/in/baby-baby-b280a43a9/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="images/icon-logo-linkedin.png"
+              alt="My LinkedIn profile"
+            >
+          </a>
         </li>
       </ul>
     </footer>
+
+    <!-- CONTACT POPOVER -->
+    <article id="contact-popover" popover>
+      <div class="contact-card">
+        <button
+          type="button"
+          class="close-button"
+          popovertarget="contact-popover"
+          popovertargetaction="hide"
+          aria-label="Close contact popover"
+        >
+          &times;
+        </button>
+
+        <img
+          src="images/my.image.png"
+          alt="Portrait of Baby"
+          class="contact-photo"
+        >
+
+        <div class="contact-info">
+          <h2>Baby</h2>
+
+          <p class="contact-bio">
+            I am a Communication Design student
+            at North Island College. I enjoy
+            graphic design, typography, and
+            web design.
+          </p>
+
+          <p>
+            Email:
+            <a href="mailto:babynamsot123@gmail.com">
+              babynamsot123@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </article>
+
   </body>
 </html>
