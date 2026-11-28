@@ -1,0 +1,19 @@
+:root {
+  --color-green: oklch(55% 0.12 150);
+  --color-purple: oklch(40% 0.12 295);
+  --color-beige: oklch(74% 0.035 70);
+  --color-dark: oklch(25% 0 0);
+  --color-light: oklch(96% 0 0);
+  --color-white: oklch(100% 0 0);
+  --color-border: oklch(86% 0 0);
+
+  --font-body: Arial, Helvetica, sans-serif;
+
+  --project-green: var(--color-green);
+  --project-border: var(--color-border);
+  --project-background: var(--color-white);
+
+  --nav-background: var(--color-purple);
+  --nav-text: var(--color-white);
+  --nav-button: var(--color-green);
+}
